@@ -40705,16 +40705,6 @@
     "awards": []
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1795591111489",
-    "date": "2026-11-25T07:20:13Z",
-    "title": "achiziționarea gazonului artificial pentru terenuri sportive și componentelor aferente",
-    "buyer": "Primaria s. Costesti, Ialoveni",
-    "cpv": "39200000-4",
-    "estimated_amount": 400000.0,
-    "bidders": [],
-    "awards": []
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1794230349541",
     "date": "2026-11-26T09:46:39Z",
     "title": "Procurarea materialelor pentru scopuri didactice, științifice și alte scopuri pentru instituțiile subordonate Direcției Educație, Tineret și Sport sectorul Ciocana  ",
@@ -40890,5 +40880,15 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1795591111489",
+    "date": "2026-11-30T07:00:00Z",
+    "title": "achiziționarea gazonului artificial pentru terenuri sportive și componentelor aferente",
+    "buyer": "Primaria s. Costesti, Ialoveni",
+    "cpv": "39200000-4",
+    "estimated_amount": 400000.0,
+    "bidders": [],
+    "awards": []
   }
 ]
