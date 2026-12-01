@@ -40365,40 +40365,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1793606577291",
-    "date": "2026-11-11T10:01:35Z",
-    "title": "Lucrări de reparație  teren de joacă la IET nr. 183 din str. L. Deleanu 1/1",
-    "buyer": "Direcţia Educaţie, Tineret şi Sport sect. Buiucani",
-    "cpv": "45200000-9",
-    "estimated_amount": 250000.0,
-    "bidders": [
-      {
-        "name": "S.R.L Urban Nova Grup",
-        "id": "MD-IDNO-1008600038815",
-        "amount": 230963.49
-      },
-      {
-        "name": "CP INVEST CONSTRUCT",
-        "id": "MD-IDNO-1023600046679",
-        "amount": 176875.57
-      }
-    ],
-    "awards": [
-      {
-        "name": "CP INVEST CONSTRUCT",
-        "id": "MD-IDNO-1023600046679",
-        "amount": 176875.57,
-        "status": "pending"
-      },
-      {
-        "name": "S.R.L Urban Nova Grup",
-        "id": "MD-IDNO-1008600038815",
-        "amount": 230963.49,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1794488799663",
     "date": "2026-11-12T13:08:40Z",
     "title": "Echipament pentru teren de joacă  și fitness, reparația acestora",
@@ -40814,40 +40780,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1794827208685",
-    "date": "2026-11-27T14:27:01Z",
-    "title": "procurarea pergola,scrinciob cu doua leagane și fuisor la tabara Dumbrava",
-    "buyer": "DIRECTIA GENERALA EDUCATIE STEFAN VODA",
-    "cpv": "43325000-7",
-    "estimated_amount": 375000.0,
-    "bidders": [
-      {
-        "name": "Mobilier Novator",
-        "id": "MD-IDNO-1002600031629",
-        "amount": 373350.0
-      },
-      {
-        "name": "Pro Tron Media",
-        "id": "MD-IDNO-1011600007699",
-        "amount": 356000.0
-      }
-    ],
-    "awards": [
-      {
-        "name": "Mobilier Novator",
-        "id": "MD-IDNO-1002600031629",
-        "amount": 355890.0,
-        "status": "pending"
-      },
-      {
-        "name": "Pro Tron Media",
-        "id": "MD-IDNO-1011600007699",
-        "amount": 356000.0,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1795790597687",
     "date": "2026-11-27T14:45:45Z",
     "title": "Procurare mobilier urban",
@@ -40890,5 +40822,73 @@
     "estimated_amount": 400000.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1794827208685",
+    "date": "2026-11-30T12:49:17Z",
+    "title": "procurarea pergola,scrinciob cu doua leagane și fuisor la tabara Dumbrava",
+    "buyer": "DIRECTIA GENERALA EDUCATIE STEFAN VODA",
+    "cpv": "43325000-7",
+    "estimated_amount": 375000.0,
+    "bidders": [
+      {
+        "name": "Mobilier Novator",
+        "id": "MD-IDNO-1002600031629",
+        "amount": 373350.0
+      },
+      {
+        "name": "Pro Tron Media",
+        "id": "MD-IDNO-1011600007699",
+        "amount": 356000.0
+      }
+    ],
+    "awards": [
+      {
+        "name": "Mobilier Novator",
+        "id": "MD-IDNO-1002600031629",
+        "amount": 355890.0,
+        "status": "pending"
+      },
+      {
+        "name": "Pro Tron Media",
+        "id": "MD-IDNO-1011600007699",
+        "amount": 356000.0,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1793606577291",
+    "date": "2026-12-01T06:33:57Z",
+    "title": "Lucrări de reparație  teren de joacă la IET nr. 183 din str. L. Deleanu 1/1",
+    "buyer": "Direcţia Educaţie, Tineret şi Sport sect. Buiucani",
+    "cpv": "45200000-9",
+    "estimated_amount": 250000.0,
+    "bidders": [
+      {
+        "name": "S.R.L Urban Nova Grup",
+        "id": "MD-IDNO-1008600038815",
+        "amount": 230963.49
+      },
+      {
+        "name": "CP INVEST CONSTRUCT",
+        "id": "MD-IDNO-1023600046679",
+        "amount": 176875.57
+      }
+    ],
+    "awards": [
+      {
+        "name": "CP INVEST CONSTRUCT",
+        "id": "MD-IDNO-1023600046679",
+        "amount": 176875.57,
+        "status": "pending"
+      },
+      {
+        "name": "S.R.L Urban Nova Grup",
+        "id": "MD-IDNO-1008600038815",
+        "amount": 230963.49,
+        "status": "pending"
+      }
+    ]
   }
 ]
