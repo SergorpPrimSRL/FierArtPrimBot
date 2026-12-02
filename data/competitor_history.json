@@ -40615,52 +40615,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1794582953137",
-    "date": "2026-11-24T14:13:37Z",
-    "title": "Complexelor de joacă, inclusiv instalarea  în cadrul Programului Buget Civil 2026",
-    "buyer": "Direcţia Generală Locativ Comunală şi Amenajare",
-    "cpv": "37500000-3",
-    "estimated_amount": 299357.49,
-    "bidders": [
-      {
-        "name": "ALEXGREEN CONCEPT SRL",
-        "id": "MD-IDNO-1017600033283",
-        "amount": 73100.0
-      },
-      {
-        "name": "PLAYGROUND STORE SRL",
-        "id": "MD-IDNO-1023600047388",
-        "amount": 171666.65
-      }
-    ],
-    "awards": [
-      {
-        "name": "PLAYGROUND STORE SRL",
-        "id": "MD-IDNO-1023600047388",
-        "amount": 171666.65,
-        "status": "pending"
-      },
-      {
-        "name": "ALEXGREEN CONCEPT SRL",
-        "id": "MD-IDNO-1017600033283",
-        "amount": 206060.0,
-        "status": "pending"
-      },
-      {
-        "name": "ALEXGREEN CONCEPT SRL",
-        "id": "MD-IDNO-1017600033283",
-        "amount": 73100.0,
-        "status": "pending"
-      },
-      {
-        "name": "PLAYGROUND STORE SRL",
-        "id": "MD-IDNO-1023600047388",
-        "amount": 77250.0,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1795590273016",
     "date": "2026-11-25T07:04:32Z",
     "title": "achiziționarea gazonului artificial pentru terenuri sportive și componentelor aferente",
@@ -40887,6 +40841,52 @@
         "name": "S.R.L Urban Nova Grup",
         "id": "MD-IDNO-1008600038815",
         "amount": 230963.49,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1794582953137",
+    "date": "2026-12-01T13:35:52Z",
+    "title": "Complexelor de joacă, inclusiv instalarea  în cadrul Programului Buget Civil 2026",
+    "buyer": "Direcţia Generală Locativ Comunală şi Amenajare",
+    "cpv": "37500000-3",
+    "estimated_amount": 299357.49,
+    "bidders": [
+      {
+        "name": "ALEXGREEN CONCEPT SRL",
+        "id": "MD-IDNO-1017600033283",
+        "amount": 73100.0
+      },
+      {
+        "name": "PLAYGROUND STORE SRL",
+        "id": "MD-IDNO-1023600047388",
+        "amount": 171666.65
+      }
+    ],
+    "awards": [
+      {
+        "name": "PLAYGROUND STORE SRL",
+        "id": "MD-IDNO-1023600047388",
+        "amount": 171666.65,
+        "status": "pending"
+      },
+      {
+        "name": "ALEXGREEN CONCEPT SRL",
+        "id": "MD-IDNO-1017600033283",
+        "amount": 206060.0,
+        "status": "pending"
+      },
+      {
+        "name": "ALEXGREEN CONCEPT SRL",
+        "id": "MD-IDNO-1017600033283",
+        "amount": 73100.0,
+        "status": "pending"
+      },
+      {
+        "name": "PLAYGROUND STORE SRL",
+        "id": "MD-IDNO-1023600047388",
+        "amount": 77250.0,
         "status": "pending"
       }
     ]
