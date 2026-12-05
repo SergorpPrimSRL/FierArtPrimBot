@@ -40286,62 +40286,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1792662509470",
-    "date": "2026-11-10T09:21:57Z",
-    "title": "Complex de joaca pentru copii inclusiv livrarea si instalare",
-    "buyer": "PRIMARIA COMUNEI PRUTENI",
-    "cpv": "39100000-3",
-    "estimated_amount": 167945.0,
-    "bidders": [
-      {
-        "name": "Nova Park Company SRL",
-        "id": "MD-IDNO-1019600055179",
-        "amount": 145960.0
-      },
-      {
-        "name": "EXIMPROD-TRADE",
-        "id": "MD-IDNO-1021609001886",
-        "amount": 158331.66
-      },
-      {
-        "name": "Trio Construct SRL",
-        "id": "MD-IDNO-1016600013974",
-        "amount": 165166.67
-      },
-      {
-        "name": "SRL,, Regina Lemn Plast\"",
-        "id": "MD-IDNO-1010607000898",
-        "amount": 154166.67
-      }
-    ],
-    "awards": [
-      {
-        "name": "Nova Park Company SRL",
-        "id": "MD-IDNO-1019600055179",
-        "amount": 145960.0,
-        "status": "pending"
-      },
-      {
-        "name": "SRL,, Regina Lemn Plast\"",
-        "id": "MD-IDNO-1010607000898",
-        "amount": 154166.67,
-        "status": "pending"
-      },
-      {
-        "name": "EXIMPROD-TRADE",
-        "id": "MD-IDNO-1021609001886",
-        "amount": 158331.66,
-        "status": "pending"
-      },
-      {
-        "name": "Trio Construct SRL",
-        "id": "MD-IDNO-1016600013974",
-        "amount": 165166.67,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1793606238124",
     "date": "2026-11-11T07:33:28Z",
     "title": "Lucrări de reparație  teren de joacă la IET nr. 54 din str.  Ion Creangă 4a ",
@@ -40910,6 +40854,62 @@
         "name": "SRL,,WESTART SPORT''",
         "id": "MD-IDNO-1016600011969",
         "amount": 396854.17,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1792662509470",
+    "date": "2026-12-04T06:27:35Z",
+    "title": "Complex de joaca pentru copii inclusiv livrarea si instalare",
+    "buyer": "PRIMARIA COMUNEI PRUTENI",
+    "cpv": "39100000-3",
+    "estimated_amount": 167945.0,
+    "bidders": [
+      {
+        "name": "Nova Park Company SRL",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 145960.0
+      },
+      {
+        "name": "EXIMPROD-TRADE",
+        "id": "MD-IDNO-1021609001886",
+        "amount": 158331.66
+      },
+      {
+        "name": "Trio Construct SRL",
+        "id": "MD-IDNO-1016600013974",
+        "amount": 165166.67
+      },
+      {
+        "name": "SRL,, Regina Lemn Plast\"",
+        "id": "MD-IDNO-1010607000898",
+        "amount": 154166.67
+      }
+    ],
+    "awards": [
+      {
+        "name": "Nova Park Company SRL",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 145960.0,
+        "status": "pending"
+      },
+      {
+        "name": "SRL,, Regina Lemn Plast\"",
+        "id": "MD-IDNO-1010607000898",
+        "amount": 154166.67,
+        "status": "pending"
+      },
+      {
+        "name": "EXIMPROD-TRADE",
+        "id": "MD-IDNO-1021609001886",
+        "amount": 158331.66,
+        "status": "pending"
+      },
+      {
+        "name": "Trio Construct SRL",
+        "id": "MD-IDNO-1016600013974",
+        "amount": 165166.67,
         "status": "pending"
       }
     ]
