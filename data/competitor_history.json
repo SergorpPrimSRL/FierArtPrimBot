@@ -40836,29 +40836,6 @@
     "awards": []
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1795591111489",
-    "date": "2026-12-03T08:00:00Z",
-    "title": "achiziționarea gazonului artificial pentru terenuri sportive și componentelor aferente",
-    "buyer": "Primaria s. Costesti, Ialoveni",
-    "cpv": "39200000-4",
-    "estimated_amount": 400000.0,
-    "bidders": [
-      {
-        "name": "SRL,,WESTART SPORT''",
-        "id": "MD-IDNO-1016600011969",
-        "amount": 396854.17
-      }
-    ],
-    "awards": [
-      {
-        "name": "SRL,,WESTART SPORT''",
-        "id": "MD-IDNO-1016600011969",
-        "amount": 396854.17,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1792662509470",
     "date": "2026-12-04T06:27:35Z",
     "title": "Complex de joaca pentru copii inclusiv livrarea si instalare",
@@ -40913,5 +40890,38 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1795591111489",
+    "date": "2026-12-04T13:07:28Z",
+    "title": "achiziționarea gazonului artificial pentru terenuri sportive și componentelor aferente",
+    "buyer": "Primaria s. Costesti, Ialoveni",
+    "cpv": "39200000-4",
+    "estimated_amount": 400000.0,
+    "bidders": [
+      {
+        "name": "SRL,,WESTART SPORT''",
+        "id": "MD-IDNO-1016600011969",
+        "amount": 396854.17
+      }
+    ],
+    "awards": [
+      {
+        "name": "SRL,,WESTART SPORT''",
+        "id": "MD-IDNO-1016600011969",
+        "amount": 396854.17,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796318755910",
+    "date": "2026-12-04T15:28:22Z",
+    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia",
+    "buyer": "Primăria Cimișlia",
+    "cpv": "71300000-1",
+    "estimated_amount": 55000.0,
+    "bidders": [],
+    "awards": []
   }
 ]
