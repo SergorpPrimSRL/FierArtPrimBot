@@ -40826,16 +40826,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1796214915187",
-    "date": "2026-12-02T12:35:15Z",
-    "title": "Achiziționarea unui foișor cu livrare și instalare",
-    "buyer": "Spitalul Clinic Militar Central",
-    "cpv": "",
-    "estimated_amount": 95833.33,
-    "bidders": [],
-    "awards": []
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1792662509470",
     "date": "2026-12-04T06:27:35Z",
     "title": "Complex de joaca pentru copii inclusiv livrarea si instalare",
@@ -40923,5 +40913,22 @@
     "estimated_amount": 55000.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796214915187",
+    "date": "2026-12-07T07:47:41Z",
+    "title": "Achiziționarea unui foișor cu livrare și instalare",
+    "buyer": "Spitalul Clinic Militar Central",
+    "cpv": "44200000-2",
+    "estimated_amount": 95833.33,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "Parchet Exotic SRL",
+        "id": "MD-IDNO-1011600043352",
+        "amount": 95833.33,
+        "status": "pending"
+      }
+    ]
   }
 ]
