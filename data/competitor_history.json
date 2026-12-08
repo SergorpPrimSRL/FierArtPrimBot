@@ -39931,40 +39931,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1792392007299",
-    "date": "2026-11-01T17:10:13Z",
-    "title": "Instalarea unui complex de joaca multifunctional si amenajarea zonei de agrement de pe teritoriul IM \"Gradina Zoologica\"",
-    "buyer": "Grădina Zoologică",
-    "cpv": "45300000-0",
-    "estimated_amount": 521235.0,
-    "bidders": [
-      {
-        "name": "Dastimart",
-        "id": "MD-IDNO-1021600020039",
-        "amount": 409510.62
-      },
-      {
-        "name": "PLAYPARK",
-        "id": "MD-IDNO-1023600065456",
-        "amount": 459988.59
-      }
-    ],
-    "awards": [
-      {
-        "name": "Dastimart",
-        "id": "MD-IDNO-1021600020039",
-        "amount": 409510.62,
-        "status": "pending"
-      },
-      {
-        "name": "PLAYPARK",
-        "id": "MD-IDNO-1023600065456",
-        "amount": 459988.59,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1793609497045",
     "date": "2026-11-02T08:55:37Z",
     "title": "Complex de joacă",
@@ -40927,6 +40893,40 @@
         "name": "Parchet Exotic SRL",
         "id": "MD-IDNO-1011600043352",
         "amount": 95833.33,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1792392007299",
+    "date": "2026-12-08T07:38:23Z",
+    "title": "Instalarea unui complex de joaca multifunctional si amenajarea zonei de agrement de pe teritoriul IM \"Gradina Zoologica\"",
+    "buyer": "Grădina Zoologică",
+    "cpv": "45300000-0",
+    "estimated_amount": 521235.0,
+    "bidders": [
+      {
+        "name": "Dastimart",
+        "id": "MD-IDNO-1021600020039",
+        "amount": 409510.62
+      },
+      {
+        "name": "PLAYPARK",
+        "id": "MD-IDNO-1023600065456",
+        "amount": 459988.59
+      }
+    ],
+    "awards": [
+      {
+        "name": "Dastimart",
+        "id": "MD-IDNO-1021600020039",
+        "amount": 409510.62,
+        "status": "pending"
+      },
+      {
+        "name": "PLAYPARK",
+        "id": "MD-IDNO-1023600065456",
+        "amount": 459988.59,
         "status": "pending"
       }
     ]
