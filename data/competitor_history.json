@@ -40930,5 +40930,32 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796827220037",
+    "date": "2026-12-09T14:42:38Z",
+    "title": "Balansoare copii",
+    "buyer": "PRIMARIA SATULUI VISCAUTI",
+    "cpv": "37530000-2",
+    "estimated_amount": 11083.34,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"ELITEH TRADE\"",
+        "id": "MD-IDNO-1013600028810",
+        "amount": 11083.34,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796890496320",
+    "date": "2026-12-10T08:16:34Z",
+    "title": "Echipament de joaca",
+    "buyer": "PRIMARIA COMUNEI GRATIESTI",
+    "cpv": "37500000-3",
+    "estimated_amount": 3500.0,
+    "bidders": [],
+    "awards": []
   }
 ]
