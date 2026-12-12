@@ -40974,5 +40974,15 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796994262398",
+    "date": "2026-12-11T13:04:22Z",
+    "title": "Achiziția de echipamente de joacă",
+    "buyer": "PRIMARIA SATULUI MAXIMOVCA",
+    "cpv": "",
+    "estimated_amount": 57500.0,
+    "bidders": [],
+    "awards": []
   }
 ]
