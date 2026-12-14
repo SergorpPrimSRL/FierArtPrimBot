@@ -40871,16 +40871,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1796318755910",
-    "date": "2026-12-04T15:28:22Z",
-    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia",
-    "buyer": "Primăria Cimișlia",
-    "cpv": "71300000-1",
-    "estimated_amount": 55000.0,
-    "bidders": [],
-    "awards": []
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1796214915187",
     "date": "2026-12-07T07:47:41Z",
     "title": "Achiziționarea unui foișor cu livrare și instalare",
@@ -41018,5 +41008,66 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797230962027",
+    "date": "2026-12-14T07:21:43Z",
+    "title": "Achiziționarea mobilă pentru Centrul Municipal de Tineret și Minori«Contemporanul», aflat în subordinea DÎTS a mun. Bălți. ",
+    "buyer": "DIRECTIA INVATAMINT,TINERET SI SPORT",
+    "cpv": "39100000-3",
+    "estimated_amount": 20598.33,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. BIGSHOP",
+        "id": "MD-IDNO-1013600039896",
+        "amount": 20598.33,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797233532100",
+    "date": "2026-12-14T07:34:04Z",
+    "title": "Procurarea construcțiilor speciale (Leagăn Urban)",
+    "buyer": "Primăria or.Vadul lui Vodă",
+    "cpv": "37500000-3",
+    "estimated_amount": 95650.0,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "PRO TRON MEDIA SRL",
+        "id": "MD-IDNO-1011600007699",
+        "amount": 95650.0,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797234764874",
+    "date": "2026-12-14T08:04:12Z",
+    "title": "Achiziţionarea mobilierului și echipamentului de joacă",
+    "buyer": "PRIMARIA SATULUI CARAHASANI",
+    "cpv": "39120000-9",
+    "estimated_amount": 80075.0,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. NOVA PARK COMPANY",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 80075.0,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796318755910",
+    "date": "2026-12-14T09:00:00Z",
+    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia",
+    "buyer": "Primăria Cimișlia",
+    "cpv": "71300000-1",
+    "estimated_amount": 55000.0,
+    "bidders": [],
+    "awards": []
   }
 ]
