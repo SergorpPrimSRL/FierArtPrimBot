@@ -40984,5 +40984,39 @@
     "estimated_amount": 57500.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797166537396",
+    "date": "2026-12-13T12:58:46Z",
+    "title": "Amenajarea unui teren de joaca pe strada Unirii nr. 2 orașul Căușeni ",
+    "buyer": "PRIMARIA ORASULUI CAUSENI",
+    "cpv": "45200000-9",
+    "estimated_amount": 190031.8,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "SOCIETATEA COMERCIALA \"SIMDOMITA\" S.R.L.",
+        "id": "MD-IDNO-1005608000268",
+        "amount": 190031.8,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797166918916",
+    "date": "2026-12-13T13:05:00Z",
+    "title": "Amenajarea unui teren de joaca amplasat pe str. 31 August, orașul Căușeni",
+    "buyer": "PRIMARIA ORASULUI CAUSENI",
+    "cpv": "45200000-9",
+    "estimated_amount": 177726.85,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "SOCIETATEA COMERCIALA \"DOMICLIS\" S.R.L.",
+        "id": "MD-IDNO-1004608001693",
+        "amount": 177726.85,
+        "status": "pending"
+      }
+    ]
   }
 ]
