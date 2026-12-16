@@ -41069,5 +41069,22 @@
     "estimated_amount": 55000.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797284817245",
+    "date": "2026-12-15T07:25:11Z",
+    "title": "Contract nr. 17, Procurarea mașinelor și utilajelor",
+    "buyer": "Primaria satului Fetești",
+    "cpv": "37500000-3",
+    "estimated_amount": 128322.0,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "SERGORP-PRIM",
+        "id": "MD-IDNO-1018608001681",
+        "amount": 128322.0,
+        "status": "pending"
+      }
+    ]
   }
 ]
