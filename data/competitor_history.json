@@ -41086,5 +41086,22 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797576849508",
+    "date": "2026-12-18T06:57:42Z",
+    "title": "Complex de joaca",
+    "buyer": "PRIMARIA SATULUI VISCAUTI",
+    "cpv": "37530000-2",
+    "estimated_amount": 116921.67,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"SERGORP-PRIM\"",
+        "id": "MD-IDNO-1018608001681",
+        "amount": 116921.67,
+        "status": "pending"
+      }
+    ]
   }
 ]
