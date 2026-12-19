@@ -41103,5 +41103,22 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797605140332",
+    "date": "2026-12-18T14:52:17Z",
+    "title": "Materiale didactice",
+    "buyer": "PRIMARIA SATULUI SLOBOZIA-DUSCA",
+    "cpv": "44400000-4",
+    "estimated_amount": 11568.0,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "SOCIETATEA COMERCIALA \"VIRULAND\" S.R.L.",
+        "id": "MD-IDNO-1003600098621",
+        "amount": 11568.0,
+        "status": "pending"
+      }
+    ]
   }
 ]
