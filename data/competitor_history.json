@@ -41130,5 +41130,22 @@
     "estimated_amount": 38550.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797844593707",
+    "date": "2026-12-21T09:38:17Z",
+    "title": "procurarea și instalarea de echipament fitness pentru or.Cantemir persoanele 50+",
+    "buyer": "PRIMARIA CANTEMIR",
+    "cpv": "37440000-4",
+    "estimated_amount": 109166.67,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"EXIMPROD-TRADE\"",
+        "id": "MD-IDNO-1021609001886",
+        "amount": 109166.67,
+        "status": "pending"
+      }
+    ]
   }
 ]
