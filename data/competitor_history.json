@@ -41147,5 +41147,22 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797857216188",
+    "date": "2026-12-21T12:48:57Z",
+    "title": "Bunuri – decorațiuni de Crăciun amenajarea Parcului Central din s. Băcioi, com. Băcioi, mun. Chișinău",
+    "buyer": "Primaria comunei Bacioi",
+    "cpv": "31500000-1",
+    "estimated_amount": 149900.0,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "Fier Cons Grup",
+        "id": "MD-IDNO-1019600025316",
+        "amount": 149900.0,
+        "status": "pending"
+      }
+    ]
   }
 ]
