@@ -39902,35 +39902,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1789026204026",
-    "date": "2026-10-30T05:57:52Z",
-    "title": "„ Echipamente și mobilier pentru terenul de joaca, inclusiv asamblarea, montarea, fixarea și punerea în funcțiune  în orașul Telenești și satul Băneștii Noi pentru implementarea inițiativelor civice selectate prin intermediul Laboratorului de Inovație Civică, ediția 2026”",
-    "buyer": "Primaria Telenesti",
-    "cpv": "37400000-2",
-    "estimated_amount": 225350.0,
-    "bidders": [
-      {
-        "name": "Nova Park Company SRL",
-        "id": "MD-IDNO-1019600055179",
-        "amount": 87908.33
-      }
-    ],
-    "awards": [
-      {
-        "name": "Nova Park Company SRL",
-        "id": "MD-IDNO-1019600055179",
-        "amount": 87908.33,
-        "status": "pending"
-      },
-      {
-        "name": "Nova Park Company SRL",
-        "id": "MD-IDNO-1019600055179",
-        "amount": 65066.66,
-        "status": "pending"
-      }
-    ]
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1793609497045",
     "date": "2026-11-02T08:55:37Z",
     "title": "Complex de joacă",
@@ -41161,6 +41132,69 @@
         "name": "Fier Cons Grup",
         "id": "MD-IDNO-1019600025316",
         "amount": 149900.0,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1789026204026",
+    "date": "2026-12-22T13:13:20Z",
+    "title": "„ Echipamente și mobilier pentru terenul de joaca, inclusiv asamblarea, montarea, fixarea și punerea în funcțiune  în orașul Telenești și satul Băneștii Noi pentru implementarea inițiativelor civice selectate prin intermediul Laboratorului de Inovație Civică, ediția 2026”",
+    "buyer": "Primaria Telenesti",
+    "cpv": "37400000-2",
+    "estimated_amount": 225350.0,
+    "bidders": [
+      {
+        "name": "Nova Park Company SRL",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 87908.33
+      }
+    ],
+    "awards": [
+      {
+        "name": "Nova Park Company SRL",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 87908.33,
+        "status": "pending"
+      },
+      {
+        "name": "Nova Park Company SRL",
+        "id": "MD-IDNO-1019600055179",
+        "amount": 65066.66,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797947676137",
+    "date": "2026-12-22T14:14:27Z",
+    "title": "dotarea grupelor crese la gradinita Lastarel",
+    "buyer": "PRIMARIA ORASULUI CALARASI",
+    "cpv": "39150000-8",
+    "estimated_amount": 143958.33,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"DIUXINOL\"",
+        "id": "MD-IDNO-1002600038318",
+        "amount": 143958.33,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1797956510128",
+    "date": "2026-12-22T16:37:35Z",
+    "title": "Achiziționarea articolelor decorative și a accesoriilor pentru împodobirea bradului de Crăciun, inclusiv instalații luminoase, globuri, ghirlande și decorațiuni festive.",
+    "buyer": "PRIMARIA BALASINESTI",
+    "cpv": "39290000-1",
+    "estimated_amount": 2499.91,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "SOCIETATEA COMERCIALA \"PAVLIUDENIX\" S.R.L.",
+        "id": "MD-IDNO-1006602000377",
+        "amount": 2499.91,
         "status": "pending"
       }
     ]
