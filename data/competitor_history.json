@@ -41198,5 +41198,22 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798014675367",
+    "date": "2026-12-23T08:34:35Z",
+    "title": "Mobilier urban – leagăne L-26/8",
+    "buyer": "PRIMARIA FLORESTI",
+    "cpv": "37500000-3",
+    "estimated_amount": 149983.33,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"SERGORP-PRIM\"",
+        "id": "MD-IDNO-1018608001681",
+        "amount": 149983.33,
+        "status": "pending"
+      }
+    ]
   }
 ]
