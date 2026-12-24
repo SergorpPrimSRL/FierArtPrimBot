@@ -41032,16 +41032,6 @@
     ]
   },
   {
-    "ocid": "ocds-b3wdp1-MD-1796318755910",
-    "date": "2026-12-14T09:00:00Z",
-    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia",
-    "buyer": "Primăria Cimișlia",
-    "cpv": "71300000-1",
-    "estimated_amount": 55000.0,
-    "bidders": [],
-    "awards": []
-  },
-  {
     "ocid": "ocds-b3wdp1-MD-1797284817245",
     "date": "2026-12-15T07:25:11Z",
     "title": "Contract nr. 17, Procurarea mașinelor și utilajelor",
@@ -41215,5 +41205,25 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798093880718",
+    "date": "2026-12-24T06:37:33Z",
+    "title": "Achiziționarea unui complex de joaca ART 139",
+    "buyer": "PRIMARIA SIPOTENI",
+    "cpv": "37500000-3",
+    "estimated_amount": 36754.0,
+    "bidders": [],
+    "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1796318755910",
+    "date": "2026-12-24T09:00:00Z",
+    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia",
+    "buyer": "Primăria Cimișlia",
+    "cpv": "71300000-1",
+    "estimated_amount": 55000.0,
+    "bidders": [],
+    "awards": []
   }
 ]
