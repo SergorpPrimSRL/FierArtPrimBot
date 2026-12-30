@@ -41225,5 +41225,39 @@
     "estimated_amount": 55000.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798629887227",
+    "date": "2026-12-30T11:27:27Z",
+    "title": "lucrări de reparații curente a trotuarului de pe str. Alexandru cel Bun, 62 și mutarea leagănului din Parcul „Mihai Eminescu” din mun. Soroca",
+    "buyer": "PRIMARIA MUNICIPIULUI SOROCA",
+    "cpv": "45200000-9",
+    "estimated_amount": 52462.68,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"P.B.D. INVEST\"",
+        "id": "MD-IDNO-1019607000721",
+        "amount": 52462.68,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798630287006",
+    "date": "2026-12-30T11:33:26Z",
+    "title": "Servicii de diriginte de șantier la obiectul: „lucrări de reparații curente a trotuarului de pe str. Alexandru cel Bun, 62 și mutarea leagănului din Parcul „Mihai Eminescu” din mun. Soroca”.",
+    "buyer": "PRIMARIA MUNICIPIULUI SOROCA",
+    "cpv": "71520000-9",
+    "estimated_amount": 577.08,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"STEV-CONSTRUCT\"",
+        "id": "MD-IDNO-1024607000484",
+        "amount": 577.08,
+        "status": "pending"
+      }
+    ]
   }
 ]
