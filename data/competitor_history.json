@@ -41259,5 +41259,15 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798651588887",
+    "date": "2026-12-30T17:33:15Z",
+    "title": "Servicii de proiectare pentru: Amenajare parcarii din preajma blocului locativ pe  str. Vasile Alecsandri, 97, or. Cimislia.",
+    "buyer": "Primăria Cimișlia",
+    "cpv": "71300000-1",
+    "estimated_amount": 55000.0,
+    "bidders": [],
+    "awards": []
   }
 ]
