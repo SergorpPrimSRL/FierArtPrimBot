@@ -41269,5 +41269,22 @@
     "estimated_amount": 55000.0,
     "bidders": [],
     "awards": []
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798712015643",
+    "date": "2026-12-31T10:18:21Z",
+    "title": "Decorațiuni festive cu ghirlande LED, inclusiv servicii de montare",
+    "buyer": "PRIMARIA COMUNEI DRASLICENI",
+    "cpv": "39300000-5",
+    "estimated_amount": 148383.34,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. PRO TRON MEDIA",
+        "id": "MD-IDNO-1011600007699",
+        "amount": 148383.34,
+        "status": "pending"
+      }
+    ]
   }
 ]
