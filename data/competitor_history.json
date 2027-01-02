@@ -41286,5 +41286,39 @@
         "status": "pending"
       }
     ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798831305218",
+    "date": "2027-01-01T19:26:21Z",
+    "title": "Amenajarea unui teren de joaca pe strada Unirii nr. 2 orașul Căușeni",
+    "buyer": "PRIMARIA ORASULUI CAUSENI",
+    "cpv": "37520000-9",
+    "estimated_amount": 149833.35,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"BADAR-M\"",
+        "id": "MD-IDNO-1014600041625",
+        "amount": 149833.35,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "ocid": "ocds-b3wdp1-MD-1798832317342",
+    "date": "2027-01-01T19:42:13Z",
+    "title": "Amenajarea unui teren de joaca pe strada 31 August, orașul Căușeni ",
+    "buyer": "PRIMARIA ORASULUI CAUSENI",
+    "cpv": "37520000-9",
+    "estimated_amount": 149833.35,
+    "bidders": [],
+    "awards": [
+      {
+        "name": "S.R.L. \"BADAR-M\"",
+        "id": "MD-IDNO-1014600041625",
+        "amount": 149833.35,
+        "status": "pending"
+      }
+    ]
   }
 ]
